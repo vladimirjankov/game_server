@@ -1,0 +1,15 @@
+[package]
+name = "gsr-client"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "gsr_client"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+protocol = { path = "../protocol" }
+tokio = { version = "1", features = ["rt-multi-thread", "net", "sync", "macros", "io-util", "time"] }
+
+[build-dependencies]
+cbindgen = "0.27"

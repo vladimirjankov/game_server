@@ -1,0 +1,5 @@
+language = "Cxx"
+include_guard = "GSR_CLIENT_H"
+documentation = true
+tab_width = 4
+style = "both"
